@@ -1,0 +1,6 @@
+# Allow all user agents to crawl the entire site
+User-agent: *
+Disallow:
+
+# Point crawlers to the sitemap
+Sitemap: https://your-website-url.com/sitemap.xml  # IMPORTANT: Replace with your actual domain

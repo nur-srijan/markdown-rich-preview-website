@@ -4,29 +4,75 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Markdown Rich Preview & Export - VS Code Extension</title>
+    <meta name="description" content="Elevate your Markdown workflow in VS Code with Markdown Rich Preview & Export. Get stunning live previews, and effortlessly export your documents to PDF and HTML. Free, fast, and open-source.">
+    <link rel="canonical" href="https://your-website-url.com/"> <!--! IMPORTANT: Replace with your actual domain -->
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://your-website-url.com/"> <!--! IMPORTANT: Replace with your actual domain -->
+    <meta property="og:title" content="Markdown Rich Preview & Export - VS Code Extension">
+    <meta property="og:description" content="Stunning live previews, effortless PDF & HTML exports, and a seamless editing experience in VS Code.">
+    <meta property="og:image" content="https://your-website-url.com/images/og-image.png"> <!--! IMPORTANT: Replace with your actual OG image URL -->
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://your-website-url.com/"> <!--! IMPORTANT: Replace with your actual domain -->
+    <meta property="twitter:title" content="Markdown Rich Preview & Export - VS Code Extension">
+    <meta property="twitter:description" content="Stunning live previews, effortless PDF & HTML exports, and a seamless editing experience in VS Code.">
+    <meta property="twitter:image" content="https://your-website-url.com/images/og-image.png"> <!--! IMPORTANT: Replace with your actual OG image URL -->
+
+    <!-- JSON-LD Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Markdown Rich Preview & Export",
+      "operatingSystem": "Windows, macOS, Linux",
+      "applicationCategory": "DeveloperApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "A powerful VS Code extension for rich, live Markdown previews and seamless exports to PDF and HTML.",
+      "url": "https://marketplace.visualstudio.com/items?itemName=nur-srijan.markdown-rich-preview",
+      "author": {
+        "@type": "Person",
+        "name": "Nur Srijan"
+      },
+      "softwareVersion": "0.0.4",
+      "downloadUrl": "https://marketplace.visualstudio.com/items?itemName=nur-srijan.markdown-rich-preview"
+    }
+    </script>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
 <body>
     <header>
         <nav>
-            <div class="logo-container">
-                <div class="logo-imageholder">
-                    <div class="logo"><img src="images/logo.png" alt="Logo"></div>
+            <div class="nav-container">
+                <div class="logo-container">
+                    <div class="logo-imageholder">
+                        <div class="logo"><img src="images/logo.png" alt="Logo"></div>
+                    </div>
+                    <div class="logo-textholder">
+                        <div class="logo-text">Markdown</div>
+                        <div class="logo-text2">Rich Preview & Export</div>
+                    </div>
                 </div>
-                <div class="logo-textholder">
-                    <!-- Logo Text in two lines -->
-                    <div class="logo-text">Markdown</div>
-                    <div class="logo-text2">Rich Preview & Export</div>
-                </div>
+                
+                <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+                    <span class="hamburger"></span>
+                </button>
+                
+                <ul id="main-nav" class="nav-links">
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#vision">Vision</a></li>
+                    <li><a href="#future-plans">Future Plans</a></li>
+                    <li><a href="#community">Community</a></li>
+                    <li><a href="https://marketplace.visualstudio.com/items?itemName=nur-srijan.markdown-rich-preview" target="_blank" class="cta-button-nav">Get Extension</a></li>
+                </ul>
             </div>
-            <ul>
-                <li><a href="#features">Features</a></li>
-                <li><a href="#vision">Vision</a></li>
-                <li><a href="#future-plans">Future Plans</a></li>
-                <li><a href="#community">Community</a></li>
-                <li><a href="https://marketplace.visualstudio.com/items?itemName=nur-srijan.markdown-rich-preview" target="_blank" class="cta-button-nav">Get Extension</a></li>
-            </ul>
         </nav>
     </header>
 
@@ -123,8 +169,8 @@
         <h2>Join Our Community <i class="fas fa-users"></i></h2>
         <p>Your feedback shapes the future of this extension! Connect with us, report issues, or suggest new features:</p>
         <div class="community-links">
-            <a href="https://github.com/nur_srijan/markdown-rich-preview/issues/new/choose" target="_blank" class="community-link"><i class="fab fa-github"></i> Report an Issue</a>
-            <a href="https://github.com/nur_srijan/markdown-rich-preview/discussions" target="_blank" class="community-link"><i class="fas fa-comments"></i> Feature Requests & Discussions</a>
+            <a href="https://github.com/nur-srijan/markdown-rich-preview/issues/new/choose" target="_blank" class="community-link"><i class="fab fa-github"></i> Report an Issue</a>
+            <a href="https://github.com/nur-srijan/markdown-rich-preview/discussions" target="_blank" class="community-link"><i class="fas fa-comments"></i> Feature Requests & Discussions</a>
             <!-- Add your social media links here -->
             <!-- Example: <a href="https://twitter.com/YourTwitterHandle" target="_blank" class="community-link"><i class="fab fa-twitter"></i> Follow on Twitter</a> -->
         </div>
@@ -132,7 +178,7 @@
 
     <footer>
         <p>&copy; 2025 Nur Srijan. All Rights Reserved.</p>
-        <p>Proudly an Open Source project. Star us on <a href="https://github.com/nur_srijan/markdown-rich-preview" target="_blank">GitHub</a>!</p>
+        <p>Proudly an Open Source project. Star us on <a href="https://github.com/nur-srijan/markdown-rich-preview" target="_blank">GitHub</a>!</p>
     </footer>
 
     <script src="script.js"></script>

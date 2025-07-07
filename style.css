@@ -10,20 +10,27 @@ body {
 header {
     background: #333;
     color: #fff;
-    padding: 0.5rem 0;
     position: sticky;
     top: 0;
     z-index: 1000;
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
 }
 
-nav {
+.nav-container {
     display: flex;
     justify-content: space-between;
     align-items: center;
     max-width: 1100px;
     margin: 0 auto;
     padding: 0 20px;
+    width: 100%;
+}
+
+nav {
+    position: relative;
+    width: 100%;
+    background: #333;
+    padding: 1rem 0;
 }
 
 .logo-container {
@@ -61,10 +68,12 @@ nav {
     mask-composite: intersect;
 }
 
-nav ul {
+.nav-links {
     list-style: none;
     padding: 0;
     display: flex;
+    margin: 0;
+    transition: transform 0.3s ease-in-out;
 }
 
 nav ul li {
@@ -235,6 +244,68 @@ footer a {
 
 footer a:hover {
     text-decoration: underline;
+}
+
+/* Mobile Navigation Toggle */
+.nav-toggle {
+    display: none; /* Hide by default on desktop */
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 1000;
+}
+
+.hamburger {
+    display: block;
+    position: relative;
+    width: 24px;
+    height: 2px;
+    background: #fff;
+    transition: all 0.3s ease-in-out;
+}
+
+.hamburger::before,
+.hamburger::after {
+    content: '';
+    position: absolute;
+    width: 24px;
+    height: 2px;
+    background: #fff;
+    transition: all 0.3s ease-in-out;
+}
+
+.hamburger::before {
+    transform: translateY(-8px);
+}
+
+.hamburger::after {
+    transform: translateY(8px);
+}
+
+/* Active state for the hamburger menu */
+.nav-toggle[aria-expanded="true"] .hamburger {
+    background: transparent;
+}
+
+.nav-toggle[aria-expanded="true"] .hamburger::before {
+    transform: rotate(45deg);
+}
+
+.nav-toggle[aria-expanded="true"] .hamburger::after {
+    transform: rotate(-45deg);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
 }
 
 /* Responsive Design */
